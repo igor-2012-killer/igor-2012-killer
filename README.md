@@ -1,6 +1,6 @@
 ### Hi, I'm Igor
 
-Backend & systems developer focused on **TypeScript / Node.js**, **Rust**, and **Go**.  
+Backend & systems developer focused on **TypeScript / Node.js** and **Rust**.  
 I build reliable backend services, automation bots, native desktop apps, and low-level hardware utilities.
 
 ---
@@ -11,7 +11,6 @@ I build reliable backend services, automation bots, native desktop apps, and low
 | :--- | :--- | :--- |
 | [**aula-win68-center**](https://github.com/igor-2012-killer/aula-win68-center) | `Rust` · `Tauri v2` · `Preact` · `USB HID` | Offline native control panel for the Aula WIN68 HE Pro magnetic keyboard with a reverse-engineered & documented HID protocol, CLI research tool, tests, and CI. |
 | [**telegram-reminder-bot**](https://github.com/igor-2012-killer/telegram-reminder-bot) | `TypeScript` · `Node.js` · `grammY` · `Prisma` | Telegram reminder bot with RU/EN natural-language parsing (`chrono-node`), recurring rules (`rrule`), Whisper voice transcription, SQLite, Docker Compose, and CI. |
-| [**GoNews**](https://github.com/igor-2012-killer/GoNews) | `Go` · `PostgreSQL` · `Docker` | Concurrent RSS aggregator and REST API service built with worker pools, context-based graceful shutdown, and clean modular architecture. |
 
 ---
 
@@ -21,8 +20,6 @@ I build reliable backend services, automation bots, native desktop apps, and low
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Node.js](https://img.shields.io/badge/Node.js-1f2328?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![Rust](https://img.shields.io/badge/Rust-1f2328?style=flat-square&logo=rust&logoColor=ffffff)
-![Go](https://img.shields.io/badge/Go-1f2328?style=flat-square&logo=go&logoColor=00ADD8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2328?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![SQLite](https://img.shields.io/badge/SQLite-1f2328?style=flat-square&logo=sqlite&logoColor=64B5F6)
 ![Prisma](https://img.shields.io/badge/Prisma-1f2328?style=flat-square&logo=prisma&logoColor=ffffff)
 
